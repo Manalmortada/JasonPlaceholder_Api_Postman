@@ -28,6 +28,13 @@ API-Testing-JSONPlaceholder/
 │── reports/
 │──README.md
 
+
+## ▶️ How to Run Tests
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/Manalmortada/JasonPlaceholder_Api_Postman.git
+
 🌐 API Under Test
 https://jsonplaceholder.typicode.com/
 
